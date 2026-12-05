@@ -1,0 +1,21 @@
+COLORES = {
+    "fondo": "#0B3077",
+    "superficie": "#0F213F",
+    "azul": "#0B3077",
+    "azul_boton": "#18478C",
+    "azul_hover": "#20549B",
+    "azul_pulsado": "#12396F",
+    "texto": "#F2F3F5",
+    "texto_secundario": "#B8C5DA",
+    "borde": "#405A80",
+    "dorado": "#B89A53",
+    "dorado_texto": "#D0B676",
+    "preguntas_fondo": "#1B4082",
+    "campo": "#0A1932",
+    "placeholder": "#9DACC5",
+    "aviso_fondo": "#27283A",
+    "desactivado": "#253754",
+    "texto_desactivado": "#91A1BA",
+    "secundario_hover": "#183052",
+    "secundario_pulsado": "#1A365E"
+}
